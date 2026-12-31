@@ -49,7 +49,7 @@
   "devDependencies": {
     "@types/node": "^22.20.5",
     "rehype": "^13.0.2",
-    "vite-plus": "1.4.0"
+    "vite-plus": "1.12.0"
   },
   "engines": {
     "node": ">=20.9.0"

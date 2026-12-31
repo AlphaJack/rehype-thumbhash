@@ -1,6 +1,6 @@
-import { defineConfig } from "vite-plus";
+import { defineConfig, type UserConfig } from "vite-plus";
 
-export default defineConfig({
+const config: UserConfig = defineConfig({
   pack: {
     entry: ["src/index.ts"],
     dts: true,
@@ -9,3 +9,5 @@ export default defineConfig({
   lint: { options: { typeAware: true, typeCheck: true } },
   test: { include: ["test/**/*.test.ts"] },
 });
+
+export default config;
